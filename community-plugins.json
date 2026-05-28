@@ -29181,5 +29181,12 @@
     "author": "Marc Panu",
     "description": "This plugin has not been manually reviewed by Obsidian staff. Replace the file explorer with an Apple Notes-style drill-down navigator.",
     "repo": "marcpanu/obsidian-mobile-explorer"
+  },
+  {
+    "id": "vir",
+    "name": "Vir",
+    "author": "Djordje Marković",
+    "description": "An LLM Wiki for Claude Code, in your Obsidian sidebar. Surface relevant notes from your distilled session knowledge as you work.",
+    "repo": "djolex999/vir-obsidian"
   }
 ]
